@@ -1,0 +1,15 @@
+/home/xitys62/workspace/c#/cs-cource/hw1/bin/Debug/net10.0/hw1
+/home/xitys62/workspace/c#/cs-cource/hw1/bin/Debug/net10.0/hw1.deps.json
+/home/xitys62/workspace/c#/cs-cource/hw1/bin/Debug/net10.0/hw1.runtimeconfig.json
+/home/xitys62/workspace/c#/cs-cource/hw1/bin/Debug/net10.0/hw1.dll
+/home/xitys62/workspace/c#/cs-cource/hw1/bin/Debug/net10.0/hw1.pdb
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.GeneratedMSBuildEditorConfig.editorconfig
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.AssemblyInfoInputs.cache
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.AssemblyInfo.cs
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.csproj.CoreCompileInputs.cache
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.sourcelink.json
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.dll
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/refint/hw1.dll
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.pdb
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/hw1.genruntimeconfig.cache
+/home/xitys62/workspace/c#/cs-cource/hw1/obj/Debug/net10.0/ref/hw1.dll
